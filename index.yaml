@@ -21,6 +21,17 @@ entries:
     urls:
     - https://github.com/protofy/protofy-helm-charts/releases/download/cloudprober-0.0.1/cloudprober-0.0.1.tgz
     version: 0.0.1
+  meshcentral:
+  - apiVersion: v2
+    appVersion: 1.3.1
+    created: "2026-11-30T13:29:22.689801266Z"
+    description: A Helm chart that deploys meshcentral
+    digest: e64a491b0a52139e7f476dfd04c03ce796aee9626a631290ae73d0bb0fad69c2
+    name: meshcentral
+    type: application
+    urls:
+    - https://github.com/protofy/protofy-helm-charts/releases/download/meshcentral-0.1.0/meshcentral-0.1.0.tgz
+    version: 0.1.0
   nginx:
   - apiVersion: v2
     appVersion: 1.25.0
@@ -1104,4 +1115,4 @@ entries:
     urls:
     - https://github.com/protofy/protofy-helm-charts/releases/download/tempo-agent-0.0.1/tempo-agent-0.0.1.tgz
     version: 0.0.1
-generated: "2026-03-16T13:51:28.308429105Z"
+generated: "2026-11-30T13:29:22.689969051Z"
