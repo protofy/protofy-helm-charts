@@ -34,6 +34,18 @@ entries:
     version: 0.1.0
   nginx:
   - apiVersion: v2
+    appVersion: 1.31.9
+    created: "2026-12-11T12:18:35.199401814Z"
+    description: This is a very simple NGINX chart, that can deploy a webserver serving
+      a site config. Its main use case is to do more complex proxy passing than an
+      ingress could handle.
+    digest: 340d2ce8363f236c47656d1ad4071da7b673fd98b460b9c8de5d535e33265f8c
+    name: nginx
+    type: application
+    urls:
+    - https://github.com/protofy/protofy-helm-charts/releases/download/nginx-1.2.0/nginx-1.2.0.tgz
+    version: 1.2.0
+  - apiVersion: v2
     appVersion: 1.25.0
     created: "2026-03-16T13:51:28.308135117Z"
     description: This is a very simple NGINX chart, that can deploy a webserver serving
@@ -1115,4 +1127,4 @@ entries:
     urls:
     - https://github.com/protofy/protofy-helm-charts/releases/download/tempo-agent-0.0.1/tempo-agent-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-30T13:29:22.689969051Z"
+generated: "2026-12-11T12:18:35.199659883Z"
