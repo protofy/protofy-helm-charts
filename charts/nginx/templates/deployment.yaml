@@ -17,8 +17,11 @@ spec:
         {{- with .Values.podAnnotations }}
         {{- toYaml . | nindent 8 }}
         {{- end }}
+        {{- if .Values.nginx.config }}
+        checksum/nginx-block-configuration: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
+        {{- end }}
         {{- if .Values.nginx.siteConfig }}
-        checksum/server-block-configuration: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
+        checksum/site-block-configuration: {{ include (print $.Template.BasePath "/configmap-sites.yaml") . | sha256sum }}
         {{- end }}
         {{- if .Values.metrics.enabled }}
         prometheus.io/scrape: "true"
